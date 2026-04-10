@@ -1,0 +1,68 @@
+#homepage{
+background-image: url(background_home.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+background-size: cover;
+}
+#athena{
+background-image: url(athena_bg.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+background-size: cover;
+}
+#chaucer{
+background-image: url(chaucer_bg.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+background-size: cover;
+}
+#fuse{
+background-image: url(fuse_bg.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+background-size: cover;
+}
+#icarus{
+background-image: url(icarus_bg.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+background-size: cover;
+}
+
+@font-face {
+    font-family: 'Augusta';
+    src: url(Fonts\Augusta.ttf);
+}
+@font-face {
+    font-family: 'Zekton';
+    src: url(Fonts\Zekton.otf);
+}
+@font-face {
+    font-family: 'AMORIA';
+    src: url(Fonts\AMORIA.otf);
+}
+h1{
+    font-family: 'Augusta';
+}
+h2{
+    font-family: 'AMORIA';
+}
+h3{
+    font-family: 'Zekton';
+}
+h4{
+    font-family: 'Zekton';
+}
+pre{
+    font-family: 'AMORIA';
+    color: white;
+}
+button{
+    padding: 5px;
+    text-align: center;
+}
